@@ -1,10 +1,7 @@
-# 💫 About Me:
-👨‍🔬 Class of 2028 at ASU for Computer Science<br>
+# Hey, I'm Billy!
 
+I'm a CS student at Arizona State University, and I'm really interested in backend development and distributed systems.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/william-burdon-763834298/) 
+I spent two summers at Microsoft interning on the Xbox Cloud Gaming (xCloud) team. My first summer, I built the service that figures out which Xbox controller you're using so you can see it on screen. The next summer, I built a tool that looks at a pull request, figures out which other services it might affect, and runs integration tests.
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
+Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/billy-burdon-763834298/)! I'd love to connect.
